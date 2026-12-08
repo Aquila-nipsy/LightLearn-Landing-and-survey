@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete the Light Learn Technology Course Interest Survey.">
+    <title>Light Learn | Learning Interest Survey</title>
+    <link rel="stylesheet" href="../css/form.css">
+</head>
+<body>
+    <main id="standalone-survey" class="standalone-survey">
+        <div class="survey-shell">
+            <div class="survey-brand">
+                <span>LL</span>
+                <strong>LIGHT LEARN</strong>
+            </div>
+
+            <div class="survey-progress" aria-label="Survey progress">
+                <div class="progress-copy">
+                    <span id="survey-step-label">Step 1 of 2</span>
+                    <strong id="survey-progress-title">Tech Course Interests Survey</strong>
+                </div>
+                <div class="progress-track">
+                    <span id="survey-progress-bar"></span>
+                </div>
+            </div>
+
+            <header class="survey-header">
+                <p class="survey-kicker">LightLearn Interest Survey</p>
+                <h2 id="survey-title">Help Us Shape Your Learning Journey</h2>
+                <p class="survey-description">
+                    Light learn is a modern online learning platform designed to empower students and young professionals with practical, job-ready tech skills. To ensure we offer the most valuable short courses and tools, we want to build this curriculum around your needs. Please take 2–3 minutes to share your preferences and help shape this platform (LightLearn)!
+                </p>
+            </header>
+
+            <form id="lightlearn-survey" novalidate>
+                <section class="survey-step" data-step="1">
+                    <h3>Tech Course Interests</h3>
+
+                    <div class="survey-field" data-error-for="email">
+                        <label for="survey-email">Email <span class="required">*</span></label>
+                        <input id="survey-email" name="email" type="email" autocomplete="email" required>
+                        <span class="field-error"></span>
+                    </div>
+
+                    <fieldset class="survey-field" data-error-for="courses">
+                        <legend>Which technology-related short courses would you be interested in taking? <span class="required">*</span></legend>
+                        <p class="field-help">Select at least two.</p>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="checkbox" name="courses" value="Web Development Basics"><span>Web Development Basics</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Python Programming"><span>Python Programming</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Qualitative Data Analysis"><span>Qualitative Data Analysis</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Quantitative Data Analysis"><span>Quantitative Data Analysis</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="AI Tools and Prompt Engineering"><span>AI Tools and Prompt Engineering</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="UI/UX Design"><span>UI/UX Design</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Digital Marketing"><span>Digital Marketing</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Project Management"><span>Project Management</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Graphic Design"><span>Graphic Design</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Git and GitHub"><span>Git and GitHub</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="SQL and Databases"><span>SQL and Databases</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="JavaScript Programming"><span>JavaScript Programming</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Machine Learning"><span>Machine Learning</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Video Editing"><span>Video Editing</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Cybersecurity Basics"><span>Cybersecurity Basics</span></label>
+                            <label class="choice"><input type="checkbox" name="courses" value="Cloud Computing Fundamentals"><span>Cloud Computing Fundamentals</span></label>
+                            <label class="choice other-choice"><input type="checkbox" name="courses" value="Other"><span>Other</span></label>
+                            <div class="other-field" data-for="courses" hidden>
+                                <label for="courses-other">Please specify</label>
+                                <input id="courses-other" name="coursesOther" type="text">
+                            </div>
+                        </div>
+                        <span class="field-error"></span>
+                    </fieldset>
+
+                    <fieldset class="survey-field">
+                        <legend>What is your preferred learning style?</legend>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="checkbox" name="learningStyles" value="Video Lessons"><span>Video Lessons</span></label>
+                            <label class="choice"><input type="checkbox" name="learningStyles" value="Reading Materials"><span>Reading Materials</span></label>
+                            <label class="choice"><input type="checkbox" name="learningStyles" value="Practical Projects"><span>Practical Projects</span></label>
+                            <label class="choice other-choice"><input type="checkbox" name="learningStyles" value="Other"><span>Other</span></label>
+                            <div class="other-field" data-for="learningStyles" hidden>
+                                <label for="learning-style-other">Please specify</label>
+                                <input id="learning-style-other" name="learningStyleOther" type="text">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="survey-field">
+                        <legend>How much time can you dedicate for a Short online course per week?</legend>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="radio" name="weeklyTime" value="Less than 2 hours"><span>Less than 2 hours</span></label>
+                            <label class="choice"><input type="radio" name="weeklyTime" value="2 - 5 hours"><span>2 - 5 hours</span></label>
+                            <label class="choice"><input type="radio" name="weeklyTime" value="5 - 8 hours"><span>5 - 8 hours</span></label>
+                            <label class="choice"><input type="radio" name="weeklyTime" value="More than 8 hours"><span>More than 8 hours</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="survey-field" data-error-for="language">
+                        <legend>Which language do you prefer studying in? <span class="required">*</span></legend>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="radio" name="language" value="English"><span>English</span></label>
+                            <label class="choice"><input type="radio" name="language" value="French"><span>French</span></label>
+                            <label class="choice other-choice"><input type="radio" name="language" value="Other"><span>Other</span></label>
+                            <div class="other-field" data-for="language" hidden>
+                                <label for="language-other">Please specify</label>
+                                <input id="language-other" name="languageOther" type="text">
+                            </div>
+                        </div>
+                        <span class="field-error"></span>
+                    </fieldset>
+
+                    <fieldset class="survey-field">
+                        <legend>What are some of the challenges you faced while studying online?</legend>
+                        <div class="choice-grid choice-grid-wide">
+                            <label class="choice"><input type="checkbox" name="challenges" value="I'm easily distracted; when notification pop-ups appear, I tend to leave the site."><span>I'm easily distracted; when notification pop-ups appear, I tend to leave the site.</span></label>
+                            <label class="choice"><input type="checkbox" name="challenges" value="Information on previous sites was disorganized or too lengthy."><span>Information on previous sites was disorganized or too lengthy.</span></label>
+                            <label class="choice"><input type="checkbox" name="challenges" value="Lack of hands-on / practical projects"><span>Lack of hands-on / practical projects</span></label>
+                            <label class="choice"><input type="checkbox" name="challenges" value="High Cost of Courses or Subscriptions"><span>High Cost of Courses or Subscriptions</span></label>
+                            <label class="choice"><input type="checkbox" name="challenges" value="Limited time due to work/school"><span>Limited time due to work/school</span></label>
+                            <label class="choice"><input type="checkbox" name="challenges" value="No Challenges"><span>No Challenges</span></label>
+                            <label class="choice"><input type="checkbox" name="challenges" value="I don't like studying online"><span>I don't like studying online</span></label>
+                            <label class="choice other-choice"><input type="checkbox" name="challenges" value="Other"><span>Other</span></label>
+                            <div class="other-field" data-for="challenges" hidden>
+                                <label for="challenge-other">Please specify</label>
+                                <input id="challenge-other" name="challengeOther" type="text">
+                            </div>
+                        </div>
+                    </fieldset>
+                </section>
+
+                <section class="survey-step" data-step="2" hidden>
+                    <h3>Background and Demographic Information</h3>
+                    <p class="section-description">Let us know more about you and your Learning Background.</p>
+
+                    <div class="survey-field">
+                        <label for="field-of-study">What is your Field of Study or Profession?</label>
+                        <select id="field-of-study" name="fieldOfStudy">
+                            <option value="">Select an option</option>
+                            <option>Engineering</option>
+                            <option>Computer Science</option>
+                            <option>Business</option>
+                            <option>Healthcare / Medicine</option>
+                            <option>Arts and Humanities</option>
+                            <option>Social Sciences / Education</option>
+                            <option>Trades / Applied Sciences</option>
+                            <option>High School / Student</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="survey-field">
+                        <legend>How much do you believe studying relevant materials online can help you now and in the future?</legend>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="radio" name="helpfulness" value="Extremely Helpful"><span>Extremely Helpful</span></label>
+                            <label class="choice"><input type="radio" name="helpfulness" value="very Helpful"><span>very Helpful</span></label>
+                            <label class="choice"><input type="radio" name="helpfulness" value="Moderately Helpful"><span>Moderately Helpful</span></label>
+                            <label class="choice"><input type="radio" name="helpfulness" value="Slightly Helpful"><span>Slightly Helpful</span></label>
+                            <label class="choice"><input type="radio" name="helpfulness" value="Not Helpful"><span>Not Helpful</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="survey-field">
+                        <legend>Which online platform have you used to study an online course before?</legend>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="checkbox" name="platforms" value="Coursera"><span>Coursera</span></label>
+                            <label class="choice"><input type="checkbox" name="platforms" value="Alison"><span>Alison</span></label>
+                            <label class="choice"><input type="checkbox" name="platforms" value="FutureLearn"><span>FutureLearn</span></label>
+                            <label class="choice"><input type="checkbox" name="platforms" value="Udemy"><span>Udemy</span></label>
+                            <label class="choice"><input type="checkbox" name="platforms" value="FreeCodeCamp"><span>FreeCodeCamp</span></label>
+                            <label class="choice"><input type="checkbox" name="platforms" value="YouTube"><span>YouTube</span></label>
+                            <label class="choice"><input type="checkbox" name="platforms" value="None"><span>None</span></label>
+                            <label class="choice other-choice"><input type="checkbox" name="platforms" value="Other"><span>Other</span></label>
+                            <div class="other-field" data-for="platforms" hidden>
+                                <label for="platform-other">Please specify</label>
+                                <input id="platform-other" name="platformOther" type="text">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="survey-field">
+                        <label for="nationality">What is your Nationality?</label>
+                        <select id="nationality" name="nationality">
+                            <option value="">Select an option</option>
+                            <option>Cameroon</option>
+                            <option>Nigeria</option>
+                            <option>Ghana</option>
+                            <option>Egypt</option>
+                            <option>South Africa</option>
+                            <option>Kenya</option>
+                            <option>Morocco</option>
+                            <option>Rwanda</option>
+                            <option>Tanzania</option>
+                            <option>Ethiopia</option>
+                            <option>Uganda</option>
+                            <option>Namibia</option>
+                            <option>Canada</option>
+                            <option>France</option>
+                            <option>United States</option>
+                            <option>United Kingdom</option>
+                            <option>Japan</option>
+                            <option>Senegal</option>
+                            <option>Botswana</option>
+                            <option>Algeria</option>
+                            <option>Tunisia</option>
+                            <option>Spain</option>
+                            <option>Italy</option>
+                            <option>Thailand</option>
+                            <option>Mexico</option>
+                            <option>Brazil</option>
+                            <option>China</option>
+                            <option>India</option>
+                            <option>Turkey</option>
+                            <option>Germany</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="survey-field">
+                        <legend>What is your gender?</legend>
+                        <div class="choice-grid">
+                            <label class="choice"><input type="radio" name="gender" value="Male"><span>Male</span></label>
+                            <label class="choice"><input type="radio" name="gender" value="Female"><span>Female</span></label>
+                            <label class="choice"><input type="radio" name="gender" value="Prefer not to say"><span>Prefer not to say</span></label>
+                        </div>
+                    </fieldset>
+                </section>
+
+                <section class="survey-review" id="survey-review" hidden>
+                    <h3>Review Your Answers</h3>
+                    <p class="section-description">Please review your responses before submitting.</p>
+                    <div id="review-content"></div>
+                </section>
+
+                <div class="survey-alert" id="survey-alert" role="alert" aria-live="polite" hidden></div>
+
+                <div class="survey-actions">
+                    <button type="button" class="survey-button survey-button-secondary" id="survey-back" hidden>Back</button>
+                    <button type="button" class="survey-button survey-button-primary" id="survey-next">Next</button>
+                </div>
+            </form>
+
+            <!-- This screen appears only after a confirmed successful submission. -->
+            <section class="survey-success-screen" id="survey-success" role="status" aria-live="polite" hidden>
+                <div class="success-icon" aria-hidden="true">✓</div>
+                <p class="success-kicker">LIGHT LEARN</p>
+                <h2>Submission Successful!</h2>
+                <h3>Thank You for Sharing Your Preferences!</h3>
+                <p>Your response has been received successfully.</p>
+                <p>Thank you for taking the time to complete the LightLearn Interest Survey. Your feedback will help us understand your learning needs and shape courses that are relevant, practical, and valuable to you.</p>
+                <p class="success-closing">We appreciate your contribution to the LightLearn journey!</p>
+                <p class="success-team">The LightLearn Team</p>
+            </section>
+        </div>
+    </main>
+
+    <script src="../js/form.js"></script>
+</body>
+</html>
